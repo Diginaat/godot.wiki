@@ -1,6 +1,6 @@
-![Diginaat Engine](images/logo/diginaat-engine-logo-black.png)
 
-# Welcome to Diginaat Engine
+
+# Welcome to Godot fork Diginaat
 
 **Diginaat Engine** is a community fork of [Godot Engine](https://github.com/godotengine/godot) (based on 4.8-beta) that adds
 DDGI, a path tracer, NVIDIA DLSS, PhysX 5 physics, a much faster renderer for big worlds, a native weather
